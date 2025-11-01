@@ -1,0 +1,7 @@
+# Compatibles con Python 3.12 y NumPy 2.x
+numpy>=2.0,<2.3
+opencv-contrib-python>=4.10
+Flask==3.0.3
+Werkzeug==3.0.3
+pillow==10.4.0
+requests==2.32.3
